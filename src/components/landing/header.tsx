@@ -5,8 +5,9 @@ import { Menu, Zap } from "lucide-react";
 
 export function Header() {
   const navLinks = [
-    { href: "#features", label: "Features" },
-    { href: "#pricing", label: "Pricing" },
+    { href: "#solution", label: "Solution" },
+    { href: "#features", label: "Fonctionnalités" },
+    { href: "#pricing", label: "Tarifs" },
     { href: "#faq", label: "FAQ" },
   ];
 
@@ -31,7 +32,7 @@ export function Header() {
           ))}
         </nav>
         <div className="flex flex-1 items-center justify-end gap-2">
-          <Button>Request a Free Demo</Button>
+          <Button>Réservez votre démo</Button>
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">

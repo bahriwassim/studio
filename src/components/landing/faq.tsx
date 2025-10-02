@@ -3,20 +3,24 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 export function Faq() {
   const faqs = [
     {
-      question: "What kind of events is EventFlow suitable for?",
-      answer: "EventFlow is designed for a wide range of events, including festivals, concerts, food truck rallies, beer gardens, and any event with food and beverage sales. Its flexible setup can be adapted to almost any venue.",
+      question: "Ai-je besoin d’une caisse enregistreuse ?",
+      answer: "Non. Un simple ordinateur ou une tablette suffit.",
     },
     {
-      question: "Is any special hardware required?",
-      answer: "No special hardware is needed for your attendees. They can use their own smartphones. For your staff, EventFlow's cash register works on any modern tablet or computer with an internet browser. You can also connect standard receipt and kitchen printers.",
+      question: "Est-ce que je peux encaisser en espèces ?",
+      answer: "Oui. Il suffit d’activer l’option “paiement en caisse” lors du paramétrage.",
     },
     {
-      question: "How do I receive payments?",
-      answer: "Payments are processed securely through our integrated payment provider and are deposited directly into your bank account. You can track all transactions in real-time through your dashboard.",
+      question: "Est-ce que ça fonctionne même si le lieu est bruyant ?",
+      answer: "Oui. Le client reçoit une notification ou un numéro de commande s’affiche à l’écran.",
     },
     {
-      question: "Can I try EventFlow before committing?",
-      answer: "Absolutely! We offer a free, no-obligation demo where we'll walk you through the platform and show you how it can be tailored to your specific event. Just click the 'Request a Free Demo' button to get started.",
+      question: "Dois-je acheter du matériel ?",
+      answer: "Non, ce n’est pas obligatoire. Mais pour plus de fluidité, vous pouvez commander le pack tablette + imprimante (prix sur demande).",
+    },
+    {
+      question: "Mes clients doivent-ils télécharger une app ?",
+      answer: "Non. Tout se passe sur leur navigateur, directement après avoir scanné le QR code.",
     },
   ];
 
@@ -27,10 +31,10 @@ export function Faq() {
           <div className="space-y-2">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Questions?</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-              Frequently Asked Questions
+              Foire Aux Questions
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Here are some of the most common questions we get about EventFlow.
+              Voici quelques-unes des questions les plus courantes que nous recevons.
             </p>
           </div>
         </div>

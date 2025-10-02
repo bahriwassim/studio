@@ -2,39 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A lively concert with a crowd enjoying the music.",
-      "imageUrl": "https://images.unsplash.com/photo-1635453874294-440fce8e16dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxldmVudCUyMGNyb3dkfGVufDB8fHx8MTc1OTMxODM1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "event crowd"
+      "description": "A lively outdoor festival with people enjoying food and music.",
+      "imageUrl": "https://images.unsplash.com/photo-1631179234473-f48fedffed9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxldmVudCUyMGZlc3RpdmFsfGVufDB8fHx8MTc1OTQxODYyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event festival"
     },
     {
       "id": "problem-queues",
-      "description": "A long line of people waiting to order food at an event.",
-      "imageUrl": "https://images.unsplash.com/photo-1641478865333-eb8b55795153?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cXVldWUlMjB3YWl0aW5nfGVufDB8fHx8MTc1OTQxODQwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "queue waiting"
+      "description": "A 3D illustration of people waiting in a long line at a food stall.",
+      "imageUrl": "https://images.unsplash.com/photo-1585984968562-1443b72fb0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWV1ZSUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NTk0MTg2MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "queue illustration"
     },
     {
       "id": "problem-staff",
-      "description": "A stressed waiter juggling multiple orders in a busy environment.",
-      "imageUrl": "https://images.unsplash.com/photo-1579853804837-769364c0500e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXN5JTIwd2FpdGVyfGVufDB8fHx8MTc1OTQxODQwOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "busy waiter"
+      "description": "A 3D illustration of a stressed waiter juggling multiple orders.",
+      "imageUrl": "https://images.unsplash.com/photo-1653478986309-77db926107b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3YWl0ZXIlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzU5NDE4NjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "waiter illustration"
+    },
+    {
+      "id": "problem-experience",
+      "description": "A 3D illustration of an unhappy customer looking at their watch.",
+      "imageUrl": "https://images.unsplash.com/photo-1567496783621-5fcab4bbbb13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1bmhhcHB5JTIwY3VzdG9tZXJ8ZW58MHx8fHwxNzU5NDE4NjI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "unhappy customer"
     },
     {
       "id": "solution-ordering",
-      "description": "A screenshot of a mobile phone displaying a digital menu for table ordering.",
-      "imageUrl": "https://images.unsplash.com/photo-1584012123175-57cb844ff01a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaG9uZSUyMG9yZGVyaW5nfGVufDB8fHx8MTc1OTQxODQxMXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "phone ordering"
-    },
-    {
-      "id": "solution-payments",
-      "description": "A screenshot showing a successful online payment confirmation on a smartphone.",
-      "imageUrl": "https://images.unsplash.com/photo-1758519289714-519a9d9b96e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwaG9uZSUyMHBheW1lbnR8ZW58MHx8fHwxNzU5NDE4NDA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "phone payment"
+      "description": "A 3D illustration of a person ordering food from a smartphone with a QR code on the table.",
+      "imageUrl": "https://images.unsplash.com/photo-1632297480951-7093254b8de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxxciUyMG9yZGVyaW5nfGVufDB8fHx8MTc1OTQxODYyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "qr ordering"
     },
     {
       "id": "solution-notifications",
-      "description": "A screenshot of an order notification on a tablet.",
-      "imageUrl": "https://images.unsplash.com/photo-1644143155332-2ae7baf7d32f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxub3RpZmljYXRpb24lMjBhbGVydHxlbnwwfHx8fDE3NTk0MTg0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "notification alert"
+      "description": "A 3D illustration of a chef looking at an order on a tablet screen while a customer receives a notification.",
+      "imageUrl": "https://images.unsplash.com/photo-1626207887298-da2fc1f50e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvcmRlciUyMG5vdGlmaWNhdGlvbnxlbnwwfHx8fDE3NTk0MTg2MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "order notification"
+    },
+    {
+      "id": "solution-takeaway",
+      "description": "A 3D illustration of a person scanning a QR code on a sign to order takeaway.",
+      "imageUrl": "https://images.unsplash.com/photo-1621546397403-0169d586abd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0YWtlYXdheSUyMG9yZGVyfGVufDB8fHx8MTc1OTQxODYyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "takeaway order"
     }
   ]
 }

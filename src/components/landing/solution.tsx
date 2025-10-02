@@ -1,33 +1,37 @@
 import Image from "next/image";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { UtensilsCrossed, Bell, ShoppingBag } from "lucide-react";
 
 export function Solution() {
   const orderingImage = PlaceHolderImages.find(img => img.id === 'solution-ordering');
-  const paymentsImage = PlaceHolderImages.find(img => img.id === 'solution-payments');
   const notificationsImage = PlaceHolderImages.find(img => img.id === 'solution-notifications');
+  const takeawayImage = PlaceHolderImages.find(img => img.id === 'solution-takeaway');
 
   const solutions = [
     {
-      value: "ordering",
-      trigger: "Table Ordering",
-      title: "Seamless QR Code Ordering",
-      description: "Attendees can scan a QR code at their table to browse the menu and place orders directly from their smartphones. No more waiting for a server.",
+      value: "service",
+      trigger: "Service à table",
+      icon: <UtensilsCrossed className="mr-2 h-4 w-4" />,
+      title: "Commande et service à table",
+      description: "Vos clients scannent un QR code unique par table, commandent et paient en ligne. Un serveur leur apporte leur commande.",
       image: orderingImage,
     },
     {
-      value: "payments",
-      trigger: "Instant Online Payments",
-      title: "Pay in a Tap",
-      description: "Integrated online payments allow guests to pay for their orders instantly and securely, splitting bills with ease and eliminating payment queues.",
-      image: paymentsImage,
+      value: "counter",
+      trigger: "Retrait au comptoir",
+      icon: <Bell className="mr-2 h-4 w-4" />,
+      title: "Notification et retrait au comptoir",
+      description: "Le client est notifié par SMS ou sur un écran quand sa commande est prête et vient la chercher au comptoir.",
+      image: notificationsImage,
     },
     {
-      value: "notifications",
-      trigger: "Order Notifications",
-      title: "Stay in the Loop",
-      description: "Kitchen and bar staff receive orders in real-time on their devices. Attendees get instant notifications when their order is ready for pickup or on its way.",
-      image: notificationsImage,
+      value: "takeaway",
+      trigger: "Commande à emporter",
+      icon: <ShoppingBag className="mr-2 h-4 w-4" />,
+      title: "QR code pour la vente à emporter",
+      description: "Le client scanne un QR code sur un panneau, commande, paie, et attend sa notification pour récupérer sa commande.",
+      image: takeawayImage,
     },
   ];
 
@@ -36,19 +40,22 @@ export function Solution() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">The Solution</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">La Solution</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-              Welcome to Effortless Events
+              Une solution simple, 100% adaptée aux événements
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              EventFlow transforms the attendee experience with a suite of powerful, easy-to-use digital tools.
+              Optimisez votre service avec des cas d'usage flexibles et efficaces.
             </p>
           </div>
         </div>
-        <Tabs defaultValue="ordering" className="w-full">
+        <Tabs defaultValue="service" className="w-full">
           <TabsList className="grid w-full grid-cols-3 max-w-lg mx-auto">
             {solutions.map((solution) => (
-              <TabsTrigger key={solution.value} value={solution.value}>{solution.trigger}</TabsTrigger>
+              <TabsTrigger key={solution.value} value={solution.value}>
+                {solution.icon}
+                {solution.trigger}
+              </TabsTrigger>
             ))}
           </TabsList>
           {solutions.map((solution) => (
@@ -65,7 +72,7 @@ export function Solution() {
                         alt={solution.image.description}
                         width={800}
                         height={600}
-                        className="rounded-lg shadow-2xl"
+                        className="rounded-lg shadow-2xl transform transition-all duration-300 hover:scale-105"
                         data-ai-hint={solution.image.imageHint}
                       />
                   )}

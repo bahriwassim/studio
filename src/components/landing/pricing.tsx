@@ -1,40 +1,41 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Check } from "lucide-react";
+import { Check, Package } from "lucide-react";
 
 export function Pricing() {
   const tiers = [
     {
-      name: "Starter",
-      price: "$49",
-      period: "/event/day",
-      commission: "2.0% + 25c",
-      description: "Perfect for small to medium-sized events getting started with digital ordering.",
+      name: "Abonnement Mensuel",
+      price: "29€",
+      period: "/ mois",
+      commission: "7% par commande",
+      description: "Accès complet à la plateforme, sans engagement. Idéal pour démarrer.",
       features: [
-        "Up to 500 orders",
-        "QR Code Ordering",
-        "Online Payments",
-        "Basic Analytics",
-        "Email Support",
+        "Accès illimité à la plateforme",
+        "QR codes personnalisés",
+        "Suivi des ventes en temps réel",
+        "Support WhatsApp 7j/7",
+        "Aide à la configuration initiale",
       ],
-      cta: "Get Started",
-      isPrimary: false,
+      cta: "Choisir cette offre",
+      isPrimary: true,
     },
     {
-      name: "Pro",
-      price: "$99",
-      period: "/event/day",
-      commission: "1.5% + 25c",
-      description: "For larger events that need advanced features and dedicated support.",
+      name: "Pack Matériel",
+      price: "Sur devis",
+      period: "",
+      commission: "Installation clé-en-main",
+      description: "Recevez une tablette et une imprimante thermique prêtes à l'emploi.",
       features: [
-        "Unlimited orders",
-        "All Starter features",
-        "Real-time Dashboards",
-        "Menu Customization",
-        "Priority Support",
+        "Tablette pré-configurée",
+        "Imprimante thermique de tickets",
+        "Prêt à l'emploi dès la réception",
+        "Achat unique",
+        "Support matériel inclus",
       ],
-      cta: "Request a Demo",
-      isPrimary: true,
+      cta: "Demander un devis",
+      isPrimary: false,
+      icon: <Package className="h-8 w-8 text-primary" />,
     },
   ];
 
@@ -43,28 +44,31 @@ export function Pricing() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Pricing</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Tarifs</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-              Simple, Transparent Pricing
+              Un modèle économique simple et transparent
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Choose the plan that's right for your event. No hidden fees, no surprises.
+              Choisissez la formule qui correspond à vos besoins. Sans frais cachés.
             </p>
           </div>
         </div>
         <div className="mx-auto grid max-w-md items-start gap-8 lg:max-w-4xl lg:grid-cols-2">
           {tiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col ${tier.isPrimary ? 'border-primary shadow-2xl' : ''}`}>
+            <Card key={tier.name} className={`flex flex-col transform transition-all duration-300 hover:scale-105 ${tier.isPrimary ? 'border-primary shadow-2xl' : 'hover:shadow-xl'}`}>
               <CardHeader>
-                <CardTitle className="flex items-baseline gap-2">
-                  <span>{tier.name}</span>
-                  {tier.isPrimary && <span className="text-xs font-medium text-primary bg-primary/10 px-2 py-0.5 rounded-full">Most Popular</span>}
-                </CardTitle>
+                <div className="flex items-center justify-between">
+                  <CardTitle className="flex items-baseline gap-2">
+                    {tier.icon}
+                    <span>{tier.name}</span>
+                  </CardTitle>
+                  {tier.isPrimary && <span className="text-xs font-medium text-primary bg-primary/10 px-2 py-0.5 rounded-full">Recommandé</span>}
+                </div>
                 <div className="flex items-baseline gap-1">
                   <span className="text-4xl font-bold">{tier.price}</span>
                   <span className="text-sm text-muted-foreground">{tier.period}</span>
                 </div>
-                 <p className="text-sm font-medium">Payment Commission: {tier.commission}</p>
+                 <p className="text-sm font-medium">{tier.commission}</p>
                 <CardDescription>{tier.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-1">

@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A lively concert with a crowd enjoying the music.",
+      "imageUrl": "https://images.unsplash.com/photo-1635453874294-440fce8e16dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxldmVudCUyMGNyb3dkfGVufDB8fHx8MTc1OTMxODM1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "event crowd"
+    },
+    {
+      "id": "problem-queues",
+      "description": "A long line of people waiting to order food at an event.",
+      "imageUrl": "https://images.unsplash.com/photo-1641478865333-eb8b55795153?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cXVldWUlMjB3YWl0aW5nfGVufDB8fHx8MTc1OTQxODQwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "queue waiting"
+    },
+    {
+      "id": "problem-staff",
+      "description": "A stressed waiter juggling multiple orders in a busy environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1579853804837-769364c0500e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXN5JTIwd2FpdGVyfGVufDB8fHx8MTc1OTQxODQwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "busy waiter"
+    },
+    {
+      "id": "solution-ordering",
+      "description": "A screenshot of a mobile phone displaying a digital menu for table ordering.",
+      "imageUrl": "https://images.unsplash.com/photo-1584012123175-57cb844ff01a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwaG9uZSUyMG9yZGVyaW5nfGVufDB8fHx8MTc1OTQxODQxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone ordering"
+    },
+    {
+      "id": "solution-payments",
+      "description": "A screenshot showing a successful online payment confirmation on a smartphone.",
+      "imageUrl": "https://images.unsplash.com/photo-1758519289714-519a9d9b96e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwaG9uZSUyMHBheW1lbnR8ZW58MHx8fHwxNzU5NDE4NDA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone payment"
+    },
+    {
+      "id": "solution-notifications",
+      "description": "A screenshot of an order notification on a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1644143155332-2ae7baf7d32f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxub3RpZmljYXRpb24lMjBhbGVydHxlbnwwfHx8fDE3NTk0MTg0MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "notification alert"
+    }
+  ]
 }

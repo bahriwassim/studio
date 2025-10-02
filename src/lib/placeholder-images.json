@@ -2,45 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A lively outdoor festival with people enjoying food and music.",
-      "imageUrl": "https://images.unsplash.com/photo-1631179234473-f48fedffed9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxldmVudCUyMGZlc3RpdmFsfGVufDB8fHx8MTc1OTQxODYyNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "event festival"
+      "description": "Abstract futuristic background with glowing lines.",
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmdXR1cmlzdGljJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzM3NTYyMzMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic abstract"
     },
     {
       "id": "problem-queues",
-      "description": "A 3D illustration of people waiting in a long line at a food stall.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-queues.png",
-      "imageHint": "queue illustration"
+      "description": "A stylized illustration of network nodes representing congested queues.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-queues-futuristic.png",
+      "imageHint": "network nodes"
     },
     {
       "id": "problem-staff",
-      "description": "A 3D illustration of a stressed waiter juggling multiple orders.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-staff.png",
-      "imageHint": "waiter illustration"
+      "description": "A stylized illustration of a person interacting with multiple holographic interfaces, representing overwhelmed staff.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-staff-futuristic.png",
+      "imageHint": "holographic interfaces"
     },
     {
       "id": "problem-experience",
-      "description": "A 3D illustration of an unhappy customer looking at their watch.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-experience.png",
-      "imageHint": "unhappy customer"
+      "description": "A stylized illustration showing a user with a negative feedback icon on a futuristic interface.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-experience-futuristic.png",
+      "imageHint": "user feedback"
     },
     {
       "id": "solution-ordering",
-      "description": "A 3D illustration of a person ordering food from a smartphone with a QR code on the table.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-ordering.png",
-      "imageHint": "qr ordering"
+      "description": "A stylized illustration of a glowing QR code being scanned by a futuristic device.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-ordering-futuristic.png",
+      "imageHint": "glowing qrcode"
     },
     {
       "id": "solution-notifications",
-      "description": "A 3D illustration of a chef looking at an order on a tablet screen while a customer receives a notification.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-notifications.png",
-      "imageHint": "order notification"
+      "description": "A stylized illustration of a notification icon popping up on a sleek, futuristic screen.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-notifications-futuristic.png",
+      "imageHint": "notification screen"
     },
     {
       "id": "solution-takeaway",
-      "description": "A 3D illustration of a person scanning a QR code on a sign to order takeaway.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-takeaway.png",
-      "imageHint": "takeaway order"
+      "description": "A stylized illustration of a product being picked up from a futuristic automated collection point.",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-takeaway-futuristic.png",
+      "imageHint": "automated pickup"
     }
   ]
 }

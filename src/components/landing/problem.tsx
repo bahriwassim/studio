@@ -45,7 +45,7 @@ export function Problem() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {problems.map((problem) => (
-            <Card key={problem.title} className="h-full transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
+            <Card key={problem.title} className="h-full bg-background border-border/50 transition-all duration-300 hover:border-accent hover:shadow-[0_0_20px_theme(colors.accent/30%)]">
                {problem.image && (
                   <div className="overflow-hidden rounded-t-lg">
                     <Image

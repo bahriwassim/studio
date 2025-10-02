@@ -40,7 +40,7 @@ export function Solution() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">La Solution</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary">La Solution</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Une solution simple, 100% adaptée aux événements
             </h2>
@@ -50,9 +50,9 @@ export function Solution() {
           </div>
         </div>
         <Tabs defaultValue="service" className="w-full">
-          <TabsList className="grid w-full grid-cols-3 max-w-lg mx-auto">
+          <TabsList className="grid w-full grid-cols-3 max-w-lg mx-auto bg-secondary">
             {solutions.map((solution) => (
-              <TabsTrigger key={solution.value} value={solution.value}>
+              <TabsTrigger key={solution.value} value={solution.value} className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
                 {solution.icon}
                 {solution.trigger}
               </TabsTrigger>
@@ -62,7 +62,7 @@ export function Solution() {
             <TabsContent key={solution.value} value={solution.value}>
               <div className="mt-8 grid gap-8 md:grid-cols-2 md:items-center">
                 <div className="space-y-4">
-                  <h3 className="text-2xl font-bold">{solution.title}</h3>
+                  <h3 className="text-2xl font-bold text-primary">{solution.title}</h3>
                   <p className="text-muted-foreground">{solution.description}</p>
                 </div>
                 <div className="flex justify-center">
@@ -72,7 +72,7 @@ export function Solution() {
                         alt={solution.image.description}
                         width={800}
                         height={600}
-                        className="rounded-lg shadow-2xl transform transition-all duration-300 hover:scale-105"
+                        className="rounded-lg shadow-2xl shadow-primary/20 transition-all duration-300 hover:scale-105"
                         data-ai-hint={solution.image.imageHint}
                       />
                   )}

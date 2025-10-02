@@ -1,8 +1,12 @@
+'use client';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Check, Package } from "lucide-react";
+import { useContactModal } from "@/hooks/use-contact-modal";
 
 export function Pricing() {
+  const { setIsOpen } = useContactModal();
+
   const tiers = [
     {
       name: "Abonnement Mensuel",
@@ -19,6 +23,7 @@ export function Pricing() {
       ],
       cta: "Choisir cette offre",
       isPrimary: true,
+      onClick: () => setIsOpen(true),
     },
     {
       name: "Pack Matériel",
@@ -36,6 +41,7 @@ export function Pricing() {
       cta: "Demander un devis",
       isPrimary: false,
       icon: <Package className="h-8 w-8 text-primary" />,
+      onClick: () => setIsOpen(true),
     },
   ];
 
@@ -44,7 +50,7 @@ export function Pricing() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Tarifs</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary">Tarifs</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Un modèle économique simple et transparent
             </h2>
@@ -55,7 +61,7 @@ export function Pricing() {
         </div>
         <div className="mx-auto grid max-w-md items-start gap-8 lg:max-w-4xl lg:grid-cols-2">
           {tiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col transform transition-all duration-300 hover:scale-105 ${tier.isPrimary ? 'border-primary shadow-2xl' : 'hover:shadow-xl'}`}>
+            <Card key={tier.name} className={`flex flex-col bg-card transition-all duration-300 ${tier.isPrimary ? 'border-2 border-primary shadow-[0_0_30px_theme(colors.primary/40%)]' : 'border border-border/50 hover:border-accent hover:shadow-[0_0_20px_theme(colors.accent/30%)]'}`}>
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="flex items-baseline gap-2">
@@ -82,7 +88,7 @@ export function Pricing() {
                 </ul>
               </CardContent>
               <CardFooter>
-                <Button className="w-full" variant={tier.isPrimary ? 'default' : 'outline'}>
+                <Button className="w-full" onClick={tier.onClick} variant={tier.isPrimary ? 'default' : 'outline'}>
                   {tier.cta}
                 </Button>
               </CardFooter>

@@ -25,11 +25,11 @@ export function Faq() {
   ];
 
   return (
-    <section id="faq" className="bg-background">
+    <section id="faq">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary">Questions?</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary font-semibold">Questions?</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Foire Aux Questions
             </h2>
@@ -41,7 +41,7 @@ export function Faq() {
         <div className="mx-auto max-w-3xl">
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
-              <AccordionItem key={index} value={`item-${index}`} className="border-border/50">
+              <AccordionItem key={index} value={`item-${index}`}>
                 <AccordionTrigger className="text-lg text-left hover:text-primary">{faq.question}</AccordionTrigger>
                 <AccordionContent className="text-base text-muted-foreground">
                   {faq.answer}

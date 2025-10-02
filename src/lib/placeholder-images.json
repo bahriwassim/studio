@@ -9,37 +9,37 @@
     {
       "id": "problem-queues",
       "description": "A 3D illustration of people waiting in a long line at a food stall.",
-      "imageUrl": "https://images.unsplash.com/photo-1585984968562-1443b72fb0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxxdWV1ZSUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NTk0MTg2MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-queues.png",
       "imageHint": "queue illustration"
     },
     {
       "id": "problem-staff",
       "description": "A 3D illustration of a stressed waiter juggling multiple orders.",
-      "imageUrl": "https://images.unsplash.com/photo-1653478986309-77db926107b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3YWl0ZXIlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzU5NDE4NjI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-staff.png",
       "imageHint": "waiter illustration"
     },
     {
       "id": "problem-experience",
       "description": "A 3D illustration of an unhappy customer looking at their watch.",
-      "imageUrl": "https://images.unsplash.com/photo-1567496783621-5fcab4bbbb13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1bmhhcHB5JTIwY3VzdG9tZXJ8ZW58MHx8fHwxNzU5NDE4NjI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/problem-experience.png",
       "imageHint": "unhappy customer"
     },
     {
       "id": "solution-ordering",
       "description": "A 3D illustration of a person ordering food from a smartphone with a QR code on the table.",
-      "imageUrl": "https://images.unsplash.com/photo-1632297480951-7093254b8de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxxciUyMG9yZGVyaW5nfGVufDB8fHx8MTc1OTQxODYyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-ordering.png",
       "imageHint": "qr ordering"
     },
     {
       "id": "solution-notifications",
       "description": "A 3D illustration of a chef looking at an order on a tablet screen while a customer receives a notification.",
-      "imageUrl": "https://images.unsplash.com/photo-1626207887298-da2fc1f50e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvcmRlciUyMG5vdGlmaWNhdGlvbnxlbnwwfHx8fDE3NTk0MTg2MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-notifications.png",
       "imageHint": "order notification"
     },
     {
       "id": "solution-takeaway",
       "description": "A 3D illustration of a person scanning a QR code on a sign to order takeaway.",
-      "imageUrl": "https://images.unsplash.com/photo-1621546397403-0169d586abd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0YWtlYXdheSUyMG9yZGVyfGVufDB8fHx8MTc1OTQxODYyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/11b223c2-19e0-47b7-897c-47402a58b093/solution-takeaway.png",
       "imageHint": "takeaway order"
     }
   ]

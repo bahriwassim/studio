@@ -37,7 +37,7 @@ export function Solution() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary font-semibold">La Solution</div>
+            <div className="inline-block rounded-lg bg-accent/50 px-3 py-1 text-sm text-primary font-semibold">La Solution</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Une solution simple, 100% adaptée aux événements
             </h2>
@@ -47,7 +47,7 @@ export function Solution() {
           </div>
         </div>
         <Tabs defaultValue="service" className="w-full">
-          <TabsList className="grid w-full grid-cols-3 max-w-lg mx-auto">
+          <TabsList className="grid w-full grid-cols-3 max-w-lg mx-auto bg-accent/50 border border-primary/20">
             {solutions.map((solution) => (
               <TabsTrigger key={solution.value} value={solution.value}>
                 {solution.icon}
@@ -62,7 +62,7 @@ export function Solution() {
                   <h3 className="text-2xl font-bold">{solution.title}</h3>
                   <p className="text-muted-foreground">{solution.description}</p>
                 </div>
-                <div className="flex justify-center group overflow-hidden rounded-lg">
+                <div className="flex justify-center group overflow-hidden rounded-lg border border-primary/20 shadow-lg shadow-primary/10">
                   {solution.image && (
                      <Image
                         src={solution.image.imageUrl}

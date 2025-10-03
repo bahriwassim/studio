@@ -15,12 +15,12 @@ export function Hero() {
           src={heroImage.imageUrl}
           alt={heroImage.description}
           fill
-          className="object-cover animate-pan-image"
+          className="object-cover"
           priority
           data-ai-hint={heroImage.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-black/40" />
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
       <div className="relative z-10 container max-w-4xl px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6">
           <h1 className="text-4xl font-bold tracking-tighter text-white sm:text-5xl md:text-6xl lg:text-7xl animate-fade-in-down [animation-delay:0.2s]">
@@ -29,7 +29,7 @@ export function Hero() {
           <p className="max-w-[700px] text-lg text-gray-200 md:text-xl animate-fade-in-down [animation-delay:0.4s]">
             La commande et le paiement à table pensés pour les pros de l’événementiel.
           </p>
-          <Button size="lg" onClick={() => setIsOpen(true)} className="px-8 py-6 text-lg animate-fade-in-up [animation-delay:0.6s]">
+          <Button size="lg" onClick={() => setIsOpen(true)} className="px-8 py-6 text-lg animate-fade-in-up [animation-delay:0.6s] shadow-lg shadow-primary/50 transform hover:scale-105 transition-transform">
             Réservez votre démo gratuite
           </Button>
         </div>

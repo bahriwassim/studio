@@ -50,7 +50,7 @@ export function Pricing() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-primary font-semibold">Tarifs</div>
+            <div className="inline-block rounded-lg bg-accent/50 px-3 py-1 text-sm text-primary font-semibold">Tarifs</div>
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Un modèle économique simple et transparent
             </h2>
@@ -61,7 +61,7 @@ export function Pricing() {
         </div>
         <div className="mx-auto grid max-w-md items-start gap-8 lg:max-w-4xl lg:grid-cols-2">
           {tiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col transition-all duration-300 ${tier.isPrimary ? 'border-2 border-primary shadow-lg' : 'border hover:shadow-md'} hover:-translate-y-2`}>
+            <Card key={tier.name} className={`flex flex-col bg-card/50 backdrop-blur-sm border transition-all duration-300 hover:-translate-y-2 ${tier.isPrimary ? 'border-primary/50 shadow-2xl shadow-primary/10' : 'border-primary/20 hover:border-primary/40'}`}>
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="flex items-center gap-2 text-2xl">

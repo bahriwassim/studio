@@ -35,9 +35,9 @@ export function Problem() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-12 sm:grid-cols-1 lg:grid-cols-3">
           {problems.map((problem) => (
-            <div key={problem.title} className="group relative flex flex-col items-center text-center">
+            <div key={problem.title} className="group relative flex flex-col items-center text-center transition-transform duration-300 hover:-translate-y-2">
                {problem.image && (
-                  <div className="overflow-hidden rounded-lg">
+                  <div className="overflow-hidden rounded-lg border border-primary/20 shadow-lg shadow-primary/10">
                     <Image
                       src={problem.image.imageUrl}
                       alt={problem.image.description}

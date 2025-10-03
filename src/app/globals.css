@@ -4,32 +4,32 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%; /* #FFFFFF */
-    --foreground: 222.2 84% 4.9%; /* #0C0A09 */
+    --background: 224 71% 4%; /* Deep Blue/Black */
+    --foreground: 210 40% 98%; /* White */
 
-    --card: 0 0% 100%; /* #FFFFFF */
-    --card-foreground: 222.2 84% 4.9%; /* #0C0A09 */
+    --card: 222 84% 6%; /* Slightly lighter blue/black */
+    --card-foreground: 210 40% 98%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover: 224 71% 4%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 262.1 83.3% 57.8%; /* #7C3AED - Vibrant Purple */
+    --primary: 262.1 83.3% 57.8%; /* Vibrant Purple */
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 210 40% 96.1%; /* #F1F5F9 */
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 222 84% 12%; /* Darker Blue */
+    --secondary-foreground: 210 40% 98%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 222 84% 12%;
+    --muted-foreground: 210 40% 60%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 222 84% 15%; /* Brighter Blue for accents */
+    --accent-foreground: 210 40% 98%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
+    --border: 222 84% 15%;
+    --input: 222 84% 12%;
     --ring: 262.1 83.3% 57.8%;
 
     --radius: 0.5rem;
@@ -40,35 +40,7 @@
     --chart-5: 27 87% 67%;
   }
 
-  .dark {
-    --background: 224 71% 4%;
-    --foreground: 210 40% 98%;
-
-    --card: 222 84% 5%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 224 71% 4%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 262.1 83.3% 57.8%;
-    --primary-foreground: 210 40% 98%;
-
-    --secondary: 222 84% 12%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 222 84% 12%;
-    --muted-foreground: 210 40% 60%;
-
-    --accent: 222 84% 12%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-
-    --border: 222 84% 15%;
-    --input: 222 84% 12%;
-    --ring: 262.1 83.3% 57.8%;
-  }
+  /* The dark theme is now the default, so no .dark class needed */
 }
 
 @layer base {

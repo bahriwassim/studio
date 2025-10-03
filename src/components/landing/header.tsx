@@ -29,13 +29,13 @@ export function Header() {
   return (
     <header className={cn(
       "sticky top-0 z-50 w-full transition-all duration-300",
-      isScrolled ? "border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60" : "bg-transparent"
+      isScrolled ? "border-b border-border/40 bg-background/80 backdrop-blur-lg" : "bg-transparent"
     )}>
-      <div className="container flex h-14 max-w-screen-2xl items-center">
+      <div className="container flex h-16 max-w-screen-2xl items-center">
         <div className="mr-4 flex items-center">
           <Link href="/" className="flex items-center gap-2 font-bold">
             <Zap className="h-6 w-6 text-primary" />
-            <span className={cn("font-headline text-lg font-semibold", isScrolled ? "text-foreground" : "text-white")}>EventFlow</span>
+            <span className="font-headline text-lg font-semibold">EventFlow</span>
           </Link>
         </div>
         <nav className="hidden items-center gap-6 text-sm md:flex">
@@ -43,25 +43,22 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className={cn(
-                "font-medium transition-colors hover:text-primary",
-                isScrolled ? "text-foreground/60" : "text-white/70 hover:text-white"
-              )}
+              className="font-medium text-foreground/70 transition-colors hover:text-primary"
             >
               {link.label}
             </Link>
           ))}
         </nav>
-        <div className="flex flex-1 items-center justify-end gap-2">
+        <div className="flex flex-1 items-center justify-end gap-4">
           <Button onClick={() => setIsOpen(true)}>Réservez votre démo</Button>
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="outline" size="icon" className={cn("md:hidden", !isScrolled && "bg-transparent border-white/50 text-white hover:bg-white/10 hover:text-white")}>
+              <Button variant="outline" size="icon" className="md:hidden">
                 <Menu className="h-5 w-5" />
                 <span className="sr-only">Toggle Menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent side="right" className="bg-background/90 backdrop-blur-lg">
               <div className="grid gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 font-bold">
                   <Zap className="h-6 w-6 text-primary" />

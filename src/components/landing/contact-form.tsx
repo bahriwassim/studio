@@ -17,7 +17,7 @@ export function ContactForm() {
 
   return (
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
-      <DialogContent className="sm:max-w-[425px]">
+      <DialogContent className="sm:max-w-[425px] bg-card/80 backdrop-blur-lg border-primary/20">
         <DialogHeader>
           <DialogTitle className="text-2xl text-primary">Réservez votre démo</DialogTitle>
           <DialogDescription>

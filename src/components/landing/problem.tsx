@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function Problem() {
@@ -22,9 +21,9 @@ export function Problem() {
   ];
 
   return (
-    <section id="problem" className="bg-secondary/50">
+    <section id="problem">
       <div className="container px-4 md:px-6">
-        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-16">
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
               Votre service de restauration est un défi ?
@@ -34,9 +33,9 @@ export function Problem() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-1 lg:grid-cols-3">
+        <div className="mx-auto grid max-w-5xl items-start gap-12 sm:grid-cols-1 lg:grid-cols-3">
           {problems.map((problem) => (
-            <Card key={problem.title} className="h-full border-0 shadow-none bg-transparent">
+            <div key={problem.title} className="group relative flex flex-col items-center text-center">
                {problem.image && (
                   <div className="overflow-hidden rounded-lg">
                     <Image
@@ -44,18 +43,14 @@ export function Problem() {
                       alt={problem.image.description}
                       width={600}
                       height={400}
-                      className="aspect-video w-full object-contain transition-transform duration-500 hover:scale-110"
+                      className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                       data-ai-hint={problem.image.imageHint}
                     />
                   </div>
                 )}
-              <CardHeader className="items-center text-center">
-                <CardTitle className="text-2xl pt-2">{problem.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <CardDescription className="text-center">{problem.description}</CardDescription>
-              </CardContent>
-            </Card>
+              <h3 className="text-2xl font-bold pt-6">{problem.title}</h3>
+              <p className="mt-2 text-muted-foreground">{problem.description}</p>
+            </div>
           ))}
         </div>
       </div>

@@ -62,14 +62,14 @@ export function Solution() {
                   <h3 className="text-2xl font-bold">{solution.title}</h3>
                   <p className="text-muted-foreground">{solution.description}</p>
                 </div>
-                <div className="flex justify-center">
+                <div className="flex justify-center group overflow-hidden rounded-lg">
                   {solution.image && (
                      <Image
                         src={solution.image.imageUrl}
                         alt={solution.image.description}
                         width={600}
                         height={500}
-                        className="rounded-lg object-contain transition-transform duration-500 hover:scale-105"
+                        className="rounded-lg object-cover transition-transform duration-500 group-hover:scale-105"
                         data-ai-hint={solution.image.imageHint}
                       />
                   )}

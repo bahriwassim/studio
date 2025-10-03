@@ -46,7 +46,7 @@ export function Pricing() {
   ];
 
   return (
-    <section id="pricing" className="bg-secondary/50">
+    <section id="pricing">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
@@ -61,7 +61,7 @@ export function Pricing() {
         </div>
         <div className="mx-auto grid max-w-md items-start gap-8 lg:max-w-4xl lg:grid-cols-2">
           {tiers.map((tier) => (
-            <Card key={tier.name} className={`flex flex-col transition-all duration-300 ${tier.isPrimary ? 'border-2 border-primary shadow-lg' : 'border hover:shadow-md'}`}>
+            <Card key={tier.name} className={`flex flex-col transition-all duration-300 ${tier.isPrimary ? 'border-2 border-primary shadow-lg' : 'border hover:shadow-md'} hover:-translate-y-2`}>
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="flex items-center gap-2 text-2xl">

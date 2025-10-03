@@ -2,45 +2,45 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Blurred photo of a vibrant festival or concert at night with many lights.",
-      "imageUrl": "https://images.unsplash.com/photo-1519750011119-950c7ea53a25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmZXN0aXZhbCUyMGJsdXJ8ZW58MHx8fHwxNzM3NzA0NzExfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "festival blur"
+      "description": "Abstract technological background with flowing lines.",
+      "imageUrl": "https://images.unsplash.com/photo-1557264337-e8a93017fe92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwYWJzdHJhY3R8ZW58MHx8fHwxNzU5NDQ3MzY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech abstract"
     },
     {
       "id": "problem-queues",
-      "description": "Photo of a long queue of people waiting.",
-      "imageUrl": "https://images.unsplash.com/photo-1714190834497-532fa110bf80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZW9wbGUlMjBsaW5lfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "people line"
+      "description": "Clean 3D illustration of people waiting in a line.",
+      "imageUrl": "https://images.unsplash.com/photo-1714252562715-0b400c61b53b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaW5lJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc1OTQ4NjYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "line illustration"
     },
     {
       "id": "problem-staff",
-      "description": "Photo of a stressed restaurant staff member.",
-      "imageUrl": "https://images.unsplash.com/photo-1698077689052-73daf0d5b10b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHJlc3NlZCUyMHN0YWZmfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "stressed staff"
+      "description": "Stylized 3D illustration of a busy staff member.",
+      "imageUrl": "https://images.unsplash.com/photo-1640672927603-9eb502f674a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidXN5JTIwc3RhZmZ8ZW58MHx8fHwxNzU5NDg2NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "busy staff"
     },
     {
       "id": "problem-experience",
-      "description": "Photo of an unhappy customer at a cafe.",
-      "imageUrl": "https://images.unsplash.com/photo-1758611975583-fddf609226a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmdyeSUyMGN1c3RvbWVyfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "angry customer"
+      "description": "3D illustration of a customer looking at their phone.",
+      "imageUrl": "https://images.unsplash.com/photo-1705948354440-32c6cfc6531a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjdXN0b21lciUyMHBob25lfGVufDB8fHx8MTc1OTQ4NjYzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer phone"
     },
     {
       "id": "solution-ordering",
-      "description": "Photo of a hand holding a smartphone scanning a QR code on a table.",
-      "imageUrl": "https://images.unsplash.com/photo-1600147131759-880e94a6185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2NhbiUyMHFyY29kZXxlbnwwfHx8fDE3NTk0Mjc1NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "3D illustration of a smartphone scanning a QR code.",
+      "imageUrl": "https://images.unsplash.com/photo-1706759755789-66d39fd252b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2FuJTIwcXJjb2RlfGVufDB8fHx8MTc1OTQyNzU0MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "scan qrcode"
     },
     {
       "id": "solution-notifications",
-      "description": "Photo of a smartphone screen showing a notification.",
-      "imageUrl": "https://images.unsplash.com/photo-1741795825836-95e930cda6b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmRlciUyMHJlYWR5fGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "order ready"
+      "description": "3D illustration of a smartphone screen showing a notification bell.",
+      "imageUrl": "https://images.unsplash.com/photo-1756576357697-13dfc5fff61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmRlciUyMG5vdGlmaWNhdGlvbnxlbnwwfHx8fDE3NTk0MTg2MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "order notification"
     },
     {
       "id": "solution-takeaway",
-      "description": "Photo of a person picking up a takeaway food bag.",
-      "imageUrl": "https://images.unsplash.com/photo-1580709510343-94c4027ac9b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMHRha2Vhd2F5fGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "happy takeaway"
+      "description": "3D illustration of a takeaway bag with a mobile phone.",
+      "imageUrl": "https://images.unsplash.com/photo-1594392167934-30e4dc2fb647?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0YWtlYXdheSUyMG9yZGVyfGVufDB8fHx8MTc1OTQxODYyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "takeaway order"
     }
   ]
 }

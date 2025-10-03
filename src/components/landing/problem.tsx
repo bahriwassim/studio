@@ -33,23 +33,26 @@ export function Problem() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-12 sm:grid-cols-1 lg:grid-cols-3">
-          {problems.map((problem) => (
-            <div key={problem.title} className="group relative flex flex-col items-center text-center transition-transform duration-300 hover:-translate-y-2">
-               {problem.image && (
-                  <div className="overflow-hidden rounded-lg border border-primary/20 shadow-lg shadow-primary/10">
-                    <Image
-                      src={problem.image.imageUrl}
-                      alt={problem.image.description}
-                      width={600}
-                      height={400}
-                      className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      data-ai-hint={problem.image.imageHint}
-                    />
-                  </div>
-                )}
-              <h3 className="text-2xl font-bold pt-6">{problem.title}</h3>
-              <p className="mt-2 text-muted-foreground">{problem.description}</p>
+
+        <div className="grid gap-16">
+          {problems.map((problem, index) => (
+            <div key={problem.title} className="grid items-center gap-8 md:grid-cols-2 lg:gap-12">
+              <div className={`flex flex-col justify-center space-y-4 ${index % 2 === 1 ? 'md:order-last' : ''}`}>
+                <h3 className="text-3xl font-bold">{problem.title}</h3>
+                <p className="text-muted-foreground md:text-lg">{problem.description}</p>
+              </div>
+              {problem.image && (
+                <div className="group relative">
+                  <Image
+                    src={problem.image.imageUrl}
+                    alt={problem.image.description}
+                    width={600}
+                    height={400}
+                    className="aspect-video w-full overflow-hidden rounded-xl object-cover shadow-2xl transition-transform duration-500 group-hover:scale-105"
+                    data-ai-hint={problem.image.imageHint}
+                  />
+                </div>
+              )}
             </div>
           ))}
         </div>

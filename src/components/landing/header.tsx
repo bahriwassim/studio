@@ -29,7 +29,7 @@ export function Header() {
   return (
     <header className={cn(
       "sticky top-0 z-50 w-full transition-all duration-300",
-      isScrolled ? "border-b border-border/40 bg-background/80 backdrop-blur-lg" : "bg-transparent"
+      isScrolled ? "border-b border-border/40 bg-background/95 backdrop-blur-lg" : "bg-transparent"
     )}>
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <div className="mr-4 flex items-center">
@@ -43,7 +43,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="font-medium text-foreground/70 transition-colors hover:text-primary"
+              className="font-medium text-muted-foreground transition-colors hover:text-primary"
             >
               {link.label}
             </Link>
@@ -58,7 +58,7 @@ export function Header() {
                 <span className="sr-only">Toggle Menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="bg-background/90 backdrop-blur-lg">
+            <SheetContent side="right" className="bg-background/95 backdrop-blur-lg">
               <div className="grid gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 font-bold">
                   <Zap className="h-6 w-6 text-primary" />
@@ -69,7 +69,7 @@ export function Header() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      className="text-lg font-medium text-foreground/80 transition-colors hover:text-primary"
+                      className="text-lg font-medium text-foreground transition-colors hover:text-primary"
                     >
                       {link.label}
                     </Link>

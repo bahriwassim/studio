@@ -17,31 +17,31 @@ export function ContactForm() {
 
   return (
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
-      <DialogContent className="sm:max-w-[425px] bg-background/80 backdrop-blur-lg border-border">
+      <DialogContent className="sm:max-w-[425px] bg-background/90 backdrop-blur-lg border-border">
         <DialogHeader>
           <DialogTitle className="text-2xl text-primary">Réservez votre démo</DialogTitle>
           <DialogDescription>
             Laissez-nous vos coordonnées et nous vous contacterons pour planifier une démonstration.
           </DialogDescription>
         </DialogHeader>
-        <div className="grid gap-4 py-4">
-          <div className="grid grid-cols-4 items-center gap-4">
-            <Label htmlFor="name" className="text-right">
+        <div className="grid gap-6 py-4">
+          <div className="grid grid-cols-1 items-center gap-2">
+            <Label htmlFor="name">
               Nom
             </Label>
-            <Input id="name" placeholder="Votre nom complet" className="col-span-3" />
+            <Input id="name" placeholder="Votre nom complet" />
           </div>
-          <div className="grid grid-cols-4 items-center gap-4">
-            <Label htmlFor="email" className="text-right">
+          <div className="grid grid-cols-1 items-center gap-2">
+            <Label htmlFor="email">
               Email
             </Label>
-            <Input id="email" type="email" placeholder="Votre adresse email" className="col-span-3" />
+            <Input id="email" type="email" placeholder="Votre adresse email" />
           </div>
-          <div className="grid grid-cols-4 items-center gap-4">
-            <Label htmlFor="message" className="text-right">
+          <div className="grid grid-cols-1 items-center gap-2">
+            <Label htmlFor="message">
               Message
             </Label>
-            <Textarea id="message" placeholder="Parlez-nous de votre événement..." className="col-span-3" />
+            <Textarea id="message" placeholder="Parlez-nous de votre événement..." />
           </div>
         </div>
         <div className="flex justify-end">

@@ -8,38 +8,38 @@
     },
     {
       "id": "problem-queues",
-      "description": "3D illustration of people standing in a line, looking bored.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a22830f-b1e7-4933-b952-f47265dc2e9c/problem-queues.png",
+      "description": "Photo of a long queue of people waiting.",
+      "imageUrl": "https://images.unsplash.com/photo-1714190834497-532fa110bf80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZW9wbGUlMjBsaW5lfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "people line"
     },
     {
       "id": "problem-staff",
-      "description": "3D illustration of a chef and a waiter characters looking stressed and overwhelmed with many orders.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a22830f-b1e7-4933-b952-f47265dc2e9c/problem-staff.png",
+      "description": "Photo of a stressed restaurant staff member.",
+      "imageUrl": "https://images.unsplash.com/photo-1698077689052-73daf0d5b10b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHJlc3NlZCUyMHN0YWZmfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "stressed staff"
     },
     {
       "id": "problem-experience",
-      "description": "3D illustration of a customer character looking angry with a thumbs down icon.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a22830f-b1e7-4933-b952-f47265dc2e9c/problem-experience.png",
+      "description": "Photo of an unhappy customer at a cafe.",
+      "imageUrl": "https://images.unsplash.com/photo-1758611975583-fddf609226a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmdyeSUyMGN1c3RvbWVyfGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "angry customer"
     },
     {
       "id": "solution-ordering",
-      "description": "3D illustration of a hand holding a smartphone scanning a QR code on a table.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a22830f-b1e7-4933-b952-f47265dc2e9c/solution-ordering.png",
+      "description": "Photo of a hand holding a smartphone scanning a QR code on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1600147131759-880e94a6185f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2NhbiUyMHFyY29kZXxlbnwwfHx8fDE3NTk0Mjc1NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "scan qrcode"
     },
     {
       "id": "solution-notifications",
-      "description": "3D illustration of a smartphone screen showing a notification that the order is ready.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a2restock-1.png",
+      "description": "Photo of a smartphone screen showing a notification.",
+      "imageUrl": "https://images.unsplash.com/photo-1741795825836-95e930cda6b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmRlciUyMHJlYWR5fGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "order ready"
     },
     {
       "id": "solution-takeaway",
-      "description": "3D illustration of a character happily picking up a takeaway bag from a counter.",
-      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326215-media/5a22830f-b1e7-4933-b952-f47265dc2e9c/solution-takeaway.png",
+      "description": "Photo of a person picking up a takeaway food bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1580709510343-94c4027ac9b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMHRha2Vhd2F5fGVufDB8fHx8MTc1OTQ4NjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy takeaway"
     }
   ]

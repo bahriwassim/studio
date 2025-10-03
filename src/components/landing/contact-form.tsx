@@ -17,35 +17,35 @@ export function ContactForm() {
 
   return (
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
-      <DialogContent className="sm:max-w-[425px] bg-background/90 backdrop-blur-lg border-border">
-        <DialogHeader>
+      <DialogContent className="sm:max-w-[425px] bg-background/80 backdrop-blur-sm border-border">
+        <DialogHeader className="text-center">
           <DialogTitle className="text-2xl text-primary">Réservez votre démo</DialogTitle>
           <DialogDescription>
-            Laissez-nous vos coordonnées et nous vous contacterons pour planifier une démonstration.
+            Laissez-nous vos coordonnées et nous vous contacterons.
           </DialogDescription>
         </DialogHeader>
-        <div className="grid gap-6 py-4">
-          <div className="grid grid-cols-1 items-center gap-2">
-            <Label htmlFor="name">
-              Nom
+        <div className="grid gap-8 py-4">
+          <div className="relative">
+            <Input id="name" placeholder=" " className="peer"/>
+            <Label htmlFor="name" className="absolute left-3 top-2.5 text-muted-foreground transition-all duration-300 peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-base peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:text-primary">
+              Nom complet
             </Label>
-            <Input id="name" placeholder="Votre nom complet" />
           </div>
-          <div className="grid grid-cols-1 items-center gap-2">
-            <Label htmlFor="email">
-              Email
+          <div className="relative">
+            <Input id="email" type="email" placeholder=" " className="peer"/>
+             <Label htmlFor="email" className="absolute left-3 top-2.5 text-muted-foreground transition-all duration-300 peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-base peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:text-primary">
+              Adresse email
             </Label>
-            <Input id="email" type="email" placeholder="Votre adresse email" />
           </div>
-          <div className="grid grid-cols-1 items-center gap-2">
-            <Label htmlFor="message">
-              Message
+          <div className="relative">
+            <Textarea id="message" placeholder=" " className="peer min-h-[100px]"/>
+            <Label htmlFor="message" className="absolute left-3 top-2.5 text-muted-foreground transition-all duration-300 peer-placeholder-shown:top-2.5 peer-placeholder-shown:text-base peer-focus:-top-5 peer-focus:text-xs peer-focus:text-primary peer-[:not(:placeholder-shown)]:-top-5 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:text-primary">
+              Parlez-nous de votre événement...
             </Label>
-            <Textarea id="message" placeholder="Parlez-nous de votre événement..." />
           </div>
         </div>
         <div className="flex justify-end">
-          <Button type="submit" variant="default">Envoyer</Button>
+          <Button type="submit" variant="default" className="w-full">Envoyer</Button>
         </div>
       </DialogContent>
     </Dialog>
